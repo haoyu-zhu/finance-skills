@@ -27,3 +27,7 @@ cp -r value-chain-investing ~/.claude/skills/
 同系列另外两个模块：[公司分析](https://github.com/haoyu-zhu/company-analysis-skills) · [行业分析](https://github.com/haoyu-zhu/industry-analysis-skills)
 
 作者主页：<https://haoyu-zhu.github.io/me/>
+
+## 许可
+
+[MIT](LICENSE) © 2026 haoyu-zhu
